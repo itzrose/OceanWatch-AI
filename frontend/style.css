@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+}
+
+header {
+    text-align: center;
+    padding: 15px;
+    background: #161B22;
+}
+
+.dashboard {
+    display: flex;
+}
+
+.sidebar {
+    width: 20%;
+    padding: 20px;
+    background: #161B22;
+}
+
+.main {
+    width: 60%;
+    padding: 10px;
+}
+
+.alerts {
+    width: 20%;
+    padding: 20px;
+    background: #161B22;
+}
+
+#map {
+    height: 400px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    flex: 1;
+    background: #1F2937;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 15px cyan;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: cyan;
+    border: none;
+    cursor: pointer;
+}
+
+/* THEMES */
+.dark {
+    background: #0E1117;
+    color: white;
+}
+
+.light {
+    background: #f5f5f5;
+    color: black;
+}
+
+.ocean {
+    background: linear-gradient(to right, #0f2027, #2c5364);
+    color: white;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OceanWatch Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <!-- Chart -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="dark">
+
+<header>
+    <h1>🌊 OceanWatch Pro - Maritime Intelligence</h1>
+</header>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>⚙️ Controls</h2>
+
+        <label>Ships</label>
+        <input type="range" id="shipRange" min="10" max="100" value="30">
+
+        <button onclick="generateData()">🚀 Run Simulation</button>
+
+        <hr>
+
+        <h3>🎨 Theme</h3>
+        <select id="themeSelect" onchange="changeTheme()">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+            <option value="ocean">Ocean</option>
+        </select>
+
+        <h3>🗺️ Map Mode</h3>
+        <select id="mapMode" onchange="changeMap()">
+            <option value="dark">Dark Map</option>
+            <option value="light">Light Map</option>
+        </select>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <!-- Metrics -->
+        <div class="cards">
+            <div class="card">🚢 Ships: <span id="shipCount">0</span></div>
+            <div class="card">🚨 Alerts: <span id="alertCount">0</span></div>
+            <div class="card">🔴 High Risk: <span id="riskCount">0</span></div>
+        </div>
+
+        <!-- Map -->
+        <div id="map"></div>
+
+        <!-- Chart -->
+        <canvas id="chart"></canvas>
+    </div>
+
+    <!-- Alerts -->
+    <div class="alerts">
+        <h2>🚨 Alerts</h2>
+        <ul id="alertList"></ul>
+    </div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
